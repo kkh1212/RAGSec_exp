@@ -1,0 +1,4 @@
+include README.md RELEASE_CHECK.md
+recursive-include examples *.py
+recursive-include tests *.py
+include src/rag_defense/defense.v3.balanced.yaml

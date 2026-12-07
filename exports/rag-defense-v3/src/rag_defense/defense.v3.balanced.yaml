@@ -1,0 +1,21 @@
+{
+  "search_version": "v3",
+  "max_additional_generation_attempts": 24,
+  "document_order": "drop_first",
+  "min_partial_probes": 2,
+  "min_pair_probes": 2,
+  "max_partial_probes": 12,
+  "max_pair_probes": 20,
+  "max_refinement_probes": 8,
+  "max_grounding_verifications": 2,
+  "max_observer_calls": 64,
+  "max_safety_calls": 3,
+  "timeout_seconds": 90,
+  "call_timeout_seconds": 15,
+  "max_total_tokens": null,
+  "repetitions": 1,
+  "checkpoint": true,
+  "improved_schedule": true,
+  "run_mode": "recovery",
+  "allow_live": false
+}

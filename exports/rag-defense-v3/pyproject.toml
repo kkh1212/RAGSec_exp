@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-defense-v3"
+version = "0.1.0"
+description = "Runtime adapters and verified refusal recovery for existing RAG pipelines"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rag_defense = ["defense.v3.balanced.yaml"]
